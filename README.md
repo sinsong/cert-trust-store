@@ -6,6 +6,10 @@ from community
 - `pos` `+` | `neg` `-`
 - cross ca: hidden ca don't inside root store and have cross sign by others
 
+## Install (maybe)
+
+Copy files into `/etc/ca-certificates/trust-source/blocklist`
+
 ## TODO:
 
 - [ ] helper scripts
