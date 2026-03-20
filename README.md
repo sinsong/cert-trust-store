@@ -19,6 +19,8 @@ Copy files into `/etc/ca-certificates/trust-source/blocklist`
 # Usefull Links
 
 - crt.sh Certificate Search https://crt.sh/
+  - crt.sh Advanced... https://crt.sh/?a=1
+  - crt.sh CA Issuers https://crt.sh/ca-issuers
 - Common CA Database (CCADB) https://www.ccadb.org/
 - Mozilla Wiki :: CA https://wiki.mozilla.org/CA
 
